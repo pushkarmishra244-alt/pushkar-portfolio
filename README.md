@@ -45,5 +45,5 @@ Deployed to Vercel. Pushes to `main` can be deployed as a static site with no bu
 
 ## Contact
 
-- Email: pushkarmishra244@gmail.com
+- Email: pushkarmishra@ezsites.tech
 - GitHub: https://github.com/pushkarmishra244-alt
