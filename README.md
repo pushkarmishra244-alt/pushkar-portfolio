@@ -47,3 +47,6 @@ Deployed to Vercel. Pushes to `main` can be deployed as a static site with no bu
 
 - Email: pushkarmishra@ezsites.tech
 - GitHub: https://github.com/pushkarmishra244-alt
+
+---
+Contact: pushkar@ezsites.tech | Instagram @ezsites.dev
