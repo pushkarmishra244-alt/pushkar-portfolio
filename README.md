@@ -1,8 +1,7 @@
 # Pushkar Mishra — Portfolio
 
-Personal portfolio site for **Pushkar Mishra**, a full-stack developer and AI builder from Patna, India.
-
-Freelance dev & SaaS founder turning ideas into full-stack products with Next.js, TypeScript, React, Python, Tailwind CSS, and Stripe — currently pursuing AI research and software internships.
+Personal portfolio for **Pushkar Mishra**, founder of **Ezsites**, from Darbhanga, India.
+Booking websites and apps for travel, cab, transport and pharmacy businesses — mockup first, checked on a real phone, shipped live.
 
 ## Live site
 
@@ -10,43 +9,37 @@ https://pushkar-portfolio-six.vercel.app
 
 Deployed on Vercel as the `pushkar-portfolio` project.
 
-## What's inside
+## Latest work (December 2026)
 
-Bold editorial / neo-brutalist design: warm cream background, vivid yellow accent, oversized name typography, monospace labels, numbered sections.
+- **Amer Tour Jaipur** — complete client booking website, agreed by the client Dec 2026 (payment not claimed): https://mockup-amer-tour-and-travels.vercel.app
+- **Chaudhary Transport** — truck-booking app MVP with customer/owner/driver/admin dashboards, customer landing page and 10-page proposal: https://cab-booking-demo-nine.vercel.app/transport?v=10roles
+- **UP pharmacy demo** — licence/pharmacist/weekly-stock/price-list/counter-QR demo, pitched from ₹12,499: https://cab-booking-demo-nine.vercel.app/pharmacy.html
+- **Ezsites demo generator** — per-business mockup links from one premium template: https://cab-booking-demo-nine.vercel.app
+- **Flying Christabel** — Mizoram tour-operator concept: https://mockup-flying-christabel.vercel.app
+- **By the numbers** — 180+ GitHub repositories (190 verified 2026-12-28), 100+ live Vercel sites, 3+ years of experience, part of 20+ SaaS projects.
 
-- **Hero** — PUSHKAR® MISHRA, Patna · IST · full-stack + AI, open to internships
-- **Manifesto** — build it, pitch it, ship it live
-- **(01) What I work with** — frontend, backend & product, AI & Python, plus an honest-numbers strip
-- **(02) Selected work** — gym management system, Chronos attendance, trade-ai, portfolio/showcase, Retail-X, each linked to its GitHub repository
-- **(03) How I work** — understand → build → test → ship
-- **Contact** — email and GitHub, AI research / software internship focus
+## Offers (starting prices)
+
+Silver ₹4,500 · Gold ₹7,500 · Premium ₹15,000 · Pharmacy from ₹12,499.
+
+## Design
+
+Bold Montgomery-style editorial: warm cream, vivid yellow, oversized name typography, monospace labels, numbered sections, horizontal work track.
 
 ## Tech
 
-Dependency-light static site — semantic HTML, modern CSS, and a small amount of vanilla JavaScript for the mobile nav and reveal-on-scroll. No build step, no environment variables, fast anywhere.
-
-- `index.html` — page structure and content
-- `styles.css` — cream/yellow editorial design system, responsive, reduced-motion support
-- `script.js` — reveal-on-scroll and horizontal project scroller
-- `favicon.svg` — site icon
-
-## Run locally
-
-```bash
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
-
-Any static file server works.
-
-## Deploy
-
-Deployed to Vercel. Pushes to `main` can be deployed as a static site with no build command and the repository root as the output directory.
+Static HTML/CSS/vanilla JS, no build step. `index.html`, `styles.css`, `script.js`, `favicon.svg`.
 
 ## Contact
 
 - Email: pushkarmishra@ezsites.tech
+- WhatsApp: +91 96123 01584
 - GitHub: https://github.com/pushkarmishra244-alt
 
----
-Contact: pushkar@ezsites.tech | Instagram @ezsites.dev
+## SEO pages (Dec 2026)
+- Home: https://pushkarmishra.is-a.dev/
+- Web developer Darbhanga: https://pushkarmishra.is-a.dev/web-developer-darbhanga/
+- Cab booking website India: https://pushkarmishra.is-a.dev/cab-booking-website-india/
+- Pharmacy website UP: https://pushkarmishra.is-a.dev/pharmacy-website-up/
+- Blog: https://pushkarmishra.is-a.dev/blog/
+- Sitemap: https://pushkarmishra.is-a.dev/sitemap.xml
