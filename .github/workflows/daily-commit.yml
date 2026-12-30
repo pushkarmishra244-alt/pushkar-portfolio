@@ -1,0 +1,36 @@
+name: Daily commit
+
+on:
+  schedule:
+    # 03:30 UTC = 09:00 IST (Asia/Kolkata)
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-log:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Append today's date to the log
+        run: |
+          if [ ! -f daily-log.md ]; then
+            printf '# Portfolio daily log\n\nAutomated daily activity log, updated by GitHub Actions. Site files are not changed by this workflow.\n\n' > daily-log.md
+          fi
+          echo "- $(TZ=Asia/Kolkata date '+%Y-%m-%d') — Portfolio daily log update" >> daily-log.md
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "Pushkar Mishra"
+          git config user.email "pushkarmishra244@gmail.com"
+          git add daily-log.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: daily log update $(TZ=Asia/Kolkata date '+%Y-%m-%d')"
+            git push
+          fi
